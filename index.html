@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111111" />
+  <meta name="description" content="Personal website and portfolio of Tyo Raditya." />
+  <title>Tyo Raditya — UI/UX Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="profile-mini" href="index.html" aria-label="Kembali ke Home">
+        <span class="avatar avatar-small">
+          <img src="myfoto.png" alt="Foto profil Tyo Raditya" />
+        </span>
+        <span class="profile-copy">
+          <strong>Tyo Raditya H</strong>
+          <small>Jr. UI/UX designer</small>
+        </span>
+      </a>
+
+      <nav class="side-nav" aria-label="Navigasi utama">
+        <a class="nav-link active" href="index.html">Home</a>
+        <a class="nav-link" href="work.html">Work</a>
+        <a class="nav-link" href="about.html">About Me</a>
+      </nav>
+
+      <a class="availability" href="#contact">
+        <span class="status-dot"></span>
+        Available for Project
+      </a>
+    </aside>
+
+    <div class="mobile-topbar">
+      <a class="mobile-brand" href="index.html">TYO<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Buka navigasi"
+        aria-expanded="false" aria-controls="sidebar">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <main class="
+    main-content">
+      <section class="hero section-anchor" id="home">
+        <div class="hero-main">
+          <div class="hero-heading">
+            <span class="avatar avatar-large">
+              <img src="myfoto.png" alt="Foto Tyo Raditya" />
+            </span>
+            <h1><span class="wave" aria-hidden="true">👋🏻</span> Hello, I’m Raditya–<br />Jr. UI/UX Designer</h1>
+          </div>
+
+          <p class="intro">
+            I'm interested in creating simple and clear designs. Studying in UI/UX
+            design, my main tools are Figma, Framer, and Blender.
+          </p>
+        </div>
+
+        <a class="cv-button" href="assets/cv.pdf" target="_blank" rel="noopener">
+          Read my CV
+        </a>
+      </section>
+
+      <section class="feature-section section-anchor" aria-label="Featured links">
+        <div class="feature-grid">
+          <a class="feature-card portfolio-card" href="#portfolio" id="portfolio">
+            <span class="card-label">Portfolio</span>
+            <span class="card-bottom">
+              <span class="card-title">My collection<br />design</span>
+          </a>
+
+          <a class="feature-card contact-card" href="#contact" id="contact">
+            <span class="card-label">Contact</span>
+            <span class="card-bottom">
+              <span class="card-title">Let’s Connect<br />and Collaborate</span>
+            </span>
+          </a>
+        </div>
+
+        <div class="marquee" aria-label="Portfolio dan Contact">
+          <div class="marquee-track">
+            <div class="marquee-group">
+              <span>//</span><span>Portfolio</span><span>//</span><span>Contact</span>
+              <span>//</span><span>Portfolio</span><span>//</span><span>Contact</span>
+              <span>//</span><span>Portfolio</span><span>//</span><span>Contact</span>
+            </div>
+            <div class="marquee-group" aria-hidden="true">
+              <span>//</span><span>Portfolio</span><span>//</span><span>Contact</span>
+              <span>//</span><span>Portfolio</span><span>//</span><span>Contact</span>
+              <span>//</span><span>Portfolio</span><span>//</span><span>Contact</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>© <span id="year">2025</span> - Tyo Raditya Hermawan</p>
+      </footer>
+    </main>
+  </div>
+  <div class="menu-backdrop" hidden></div>
+</body>
+</html>

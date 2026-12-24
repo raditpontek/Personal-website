@@ -197,3 +197,38 @@ footer{border-top:1px solid var(--line);padding:26px 0 34px;text-align:center;co
   html{scroll-behavior:auto}
   .reveal{animation:none}
 }
+
+/* ---------- Theme toggle + light mode ---------- */
+body,.navbar,.project,.stat,.social,.tools span,.section-tag,.nav-links,.nav-links a,.mobile-drawer,.mobile-drawer nav a,.menu-btn,.theme-btn,.nav-cv,.cv-btn{transition:background-color .35s ease,color .35s ease,border-color .35s ease,box-shadow .35s ease}
+.theme-btn{display:inline-grid;place-items:center;width:44px;height:44px;flex:none;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.04);color:var(--text)}
+.theme-btn:hover{transform:translateY(-1px)}
+.theme-btn svg{width:20px;height:20px}
+.theme-btn .icon-moon{display:none}
+html[data-theme="light"] .theme-btn .icon-sun{display:none}
+html[data-theme="light"] .theme-btn .icon-moon{display:block}
+.drawer-actions .theme-btn{margin-left:auto}
+html[data-theme="light"]{color-scheme:light;--bg:#f7f4ec;--bg2:#fffdf7;--panel:#ffffff;--line:#e3ddd0;--text:#171713;--muted:#4c4a43;--faint:#6d6a60;--green:#12b544;--green-bg:#d8f7df}
+html[data-theme="dark"]{color-scheme:dark}
+html[data-theme="light"] ::selection{background:#171713;color:#fff}
+html[data-theme="light"] .navbar{background:rgba(247,244,236,.85)}
+html[data-theme="light"] .navbar.scrolled{background:rgba(247,244,236,.96);box-shadow:0 14px 40px rgba(60,50,20,.14)}
+html[data-theme="light"] .brand-avatar img,html[data-theme="light"] .hero-photo{border-color:#d8d2c2}
+html[data-theme="light"] .nav-links{background:rgba(23,23,19,.05)}
+html[data-theme="light"] .nav-links a:hover{color:#171713;background:#ece6d8}
+html[data-theme="light"] .nav-links a.active{color:#171713;background:#e2dbc9}
+html[data-theme="light"] .theme-btn{background:rgba(23,23,19,.05)}
+html[data-theme="light"] .nav-cv,html[data-theme="light"] .cv-btn{background:#171713;color:#fff;box-shadow:0 8px 24px rgba(23,23,19,.18)}
+html[data-theme="light"] .nav-cv:hover,html[data-theme="light"] .cv-btn:hover{box-shadow:0 10px 28px rgba(23,23,19,.28)}
+html[data-theme="light"] .tools span,html[data-theme="light"] .section-tag{border-color:#d8d2c2}
+html[data-theme="light"] a.project:hover{border-color:#c9c0aa;box-shadow:0 16px 36px rgba(60,50,20,.12)}
+html[data-theme="light"] .project .thumb,html[data-theme="light"] .slideshow{background:#ece6d8}
+html[data-theme="light"] .project-meta .go{border-color:#d8d2c2}
+html[data-theme="light"] a.project:hover .go{background:#171713;color:#fff}
+html[data-theme="light"] a.social:hover{border-color:#c9c0aa;box-shadow:0 14px 30px rgba(60,50,20,.10)}
+html[data-theme="light"] .menu-btn{border-color:#d8d2c2;background:rgba(23,23,19,.05)}
+html[data-theme="light"] .menu-btn i,html[data-theme="light"] .menu-btn i::before,html[data-theme="light"] .menu-btn i::after{background:#171713}
+html[data-theme="light"] body.menu-open .menu-btn i{background:transparent}
+html[data-theme="light"] .mobile-drawer{background:#fffdf7;border-color:#e3ddd0;box-shadow:0 28px 70px rgba(60,50,20,.22)}
+html[data-theme="light"] .mobile-drawer nav a:hover{color:#171713;background:#f0eadb}
+html[data-theme="light"] .mobile-drawer nav a.active{color:#171713;background:#e7dfcb}
+html[data-theme="light"] .backdrop{background:rgba(40,36,24,.45)}

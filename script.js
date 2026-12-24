@@ -104,3 +104,25 @@ function restart(){
 restart();
 
 document.getElementById('year').textContent = new Date().getFullYear();
+
+/* Dark/light theme toggle */
+(function(){
+  var root = document.documentElement;
+  var buttons = document.querySelectorAll('[data-theme-toggle]');
+  function sync(){
+    var light = root.getAttribute('data-theme') === 'light';
+    buttons.forEach(function(b){
+      b.setAttribute('aria-pressed', light ? 'true' : 'false');
+      b.setAttribute('aria-label', light ? 'Ganti ke mode gelap' : 'Ganti ke mode terang');
+    });
+  }
+  buttons.forEach(function(b){
+    b.addEventListener('click', function(){
+      var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch(e) {}
+      sync();
+    });
+  });
+  sync();
+})();
